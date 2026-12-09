@@ -1,0 +1,120 @@
+{
+  "areas": [
+    {
+      "areaId": "area_1_file_island",
+      "name": "Area 1: File Island (Forest)",
+      "targetSteps": 1000,
+      "encounters": [
+        { "id": "kunemon", "name": "Kunemon", "attribute": "VIRUS", "hp": 70, "atk": 22, "spd": 18 },
+        { "id": "gazimon", "name": "Gazimon", "attribute": "VIRUS", "hp": 85, "atk": 25, "spd": 22 },
+        { "id": "dokunemon", "name": "Dokunemon", "attribute": "VIRUS", "hp": 75, "atk": 24, "spd": 20 },
+        { "id": "veggiemon", "name": "Veggiemon", "attribute": "VIRUS", "hp": 95, "atk": 27, "spd": 17 }
+      ],
+      "boss": {
+        "id": "boss_devimon",
+        "name": "Devimon",
+        "stage": "ADULT",
+        "attribute": "VIRUS",
+        "hp": 190,
+        "atk": 52,
+        "spd": 45
+      }
+    },
+    {
+      "areaId": "area_2_server_continent",
+      "name": "Area 2: Server Continent (Desert)",
+      "targetSteps": 2500,
+      "encounters": [
+        { "id": "tyranomon", "name": "Tyranomon", "attribute": "DATA", "hp": 140, "atk": 40, "spd": 34 },
+        { "id": "meramon", "name": "Meramon", "attribute": "DATA", "hp": 135, "atk": 44, "spd": 38 },
+        { "id": "ogremon", "name": "Ogremon", "attribute": "VIRUS", "hp": 150, "atk": 42, "spd": 35 },
+        { "id": "bakemon", "name": "Bakemon", "attribute": "VIRUS", "hp": 130, "atk": 39, "spd": 40 }
+      ],
+      "boss": {
+        "id": "boss_etemon",
+        "name": "Etemon",
+        "stage": "PERFECT",
+        "attribute": "VIRUS",
+        "hp": 270,
+        "atk": 78,
+        "spd": 70
+      }
+    },
+    {
+      "areaId": "area_3_myotismon_castle",
+      "name": "Area 3: Myotismon's Castle / Real World",
+      "targetSteps": 4500,
+      "encounters": [
+        { "id": "demidevimon", "name": "DemiDevimon", "attribute": "VIRUS", "hp": 175, "atk": 55, "spd": 58 },
+        { "id": "wizarmon", "name": "Wizarmon", "attribute": "DATA", "hp": 180, "atk": 60, "spd": 54 },
+        { "id": "phantomon", "name": "Phantomon", "attribute": "VIRUS", "hp": 200, "atk": 66, "spd": 60 },
+        { "id": "raremon", "name": "Raremon", "attribute": "VIRUS", "hp": 220, "atk": 62, "spd": 42 }
+      ],
+      "boss": {
+        "id": "boss_venom_myotismon",
+        "name": "VenomMyotismon",
+        "stage": "ULTIMATE",
+        "attribute": "VIRUS",
+        "hp": 360,
+        "atk": 102,
+        "spd": 88
+      }
+    },
+    {
+      "areaId": "area_4_spiral_ocean_forest",
+      "name": "Area 4: Spiral Mountain (Ocean & Forest)",
+      "targetSteps": 6500,
+      "encounters": [
+        { "id": "megaseadramon", "name": "MegaSeadramon", "attribute": "DATA", "hp": 240, "atk": 76, "spd": 74 },
+        { "id": "cherrymon", "name": "Cherrymon", "attribute": "VIRUS", "hp": 250, "atk": 74, "spd": 65 },
+        { "id": "scorpiomon", "name": "Scorpiomon", "attribute": "VIRUS", "hp": 235, "atk": 78, "spd": 72 }
+      ],
+      "boss": {
+        "id": "boss_metalseadramon_puppetmon",
+        "name": "MetalSeadramon & Puppetmon",
+        "stage": "ULTIMATE",
+        "attribute": "DATA",
+        "hp": 410,
+        "atk": 115,
+        "spd": 98
+      }
+    },
+    {
+      "areaId": "area_5_spiral_city_wasteland",
+      "name": "Area 5: Spiral Mountain (City & Wasteland)",
+      "targetSteps": 8500,
+      "encounters": [
+        { "id": "megadramon", "name": "Megadramon", "attribute": "VIRUS", "hp": 270, "atk": 88, "spd": 82 },
+        { "id": "warumonzaemon", "name": "WaruMonzaemon", "attribute": "VIRUS", "hp": 265, "atk": 85, "spd": 80 },
+        { "id": "ladydevimon_mob", "name": "LadyDevimon", "attribute": "VIRUS", "hp": 260, "atk": 90, "spd": 86 }
+      ],
+      "boss": {
+        "id": "boss_machinedramon_piedmon",
+        "name": "Machinedramon & Piedmon",
+        "stage": "ULTIMATE",
+        "attribute": "VIRUS",
+        "hp": 450,
+        "atk": 128,
+        "spd": 106
+      }
+    },
+    {
+      "areaId": "area_6_wall_of_fire",
+      "name": "Final Area: Wall of Fire",
+      "targetSteps": 10000,
+      "encounters": [
+        { "id": "shadow_dark_master_1", "name": "Chaos Seadramon", "attribute": "VIRUS", "hp": 310, "atk": 104, "spd": 96 },
+        { "id": "shadow_dark_master_2", "name": "Chaos Piedmon", "attribute": "VIRUS", "hp": 320, "atk": 110, "spd": 102 }
+      ],
+      "boss": {
+        "id": "boss_apocalymon",
+        "name": "Apocalymon",
+        "stage": "ULTIMATE",
+        "attribute": "VIRUS",
+        "hp": 520,
+        "atk": 144,
+        "spd": 118
+      }
+    }
+  ]
+}
