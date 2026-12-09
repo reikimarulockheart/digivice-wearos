@@ -1,0 +1,460 @@
+{
+  "lines": [
+    {
+      "lineId": "line_puttimon",
+      "name": "Puttimon Line",
+      "starterId": "puttimon",
+      "stages": [
+        {
+          "id": "puttimon",
+          "name": "Puttimon",
+          "stage": "BABY_1",
+          "attribute": "NONE",
+          "hp": 40,
+          "atk": 12,
+          "spd": 14,
+          "nextEvolutions": [
+            { "targetId": "cupimon", "minSteps": 50, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "cupimon",
+          "name": "Cupimon",
+          "stage": "BABY_2",
+          "attribute": "NONE",
+          "hp": 65,
+          "atk": 18,
+          "spd": 20,
+          "nextEvolutions": [
+            { "targetId": "wizardmon", "minSteps": 300, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "wizardmon",
+          "name": "Wizardmon",
+          "stage": "CHILD",
+          "attribute": "DATA",
+          "hp": 110,
+          "atk": 32,
+          "spd": 30,
+          "nextEvolutions": [
+            { "targetId": "lucemon", "minSteps": 1500, "minWins": 3, "minWinRate": 0.4, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "lucemon",
+          "name": "Lucemon",
+          "stage": "ADULT",
+          "attribute": "VACCINE",
+          "hp": 180,
+          "atk": 58,
+          "spd": 55,
+          "nextEvolutions": [
+            { "targetId": "lucemon_falldown", "minSteps": 4000, "minWins": 8, "minWinRate": 0.5, "requiresBossId": "boss_etemon" }
+          ]
+        },
+        {
+          "id": "lucemon_falldown",
+          "name": "Lucemon Falldown Mode",
+          "stage": "PERFECT",
+          "attribute": "VIRUS",
+          "hp": 290,
+          "atk": 95,
+          "spd": 85,
+          "nextEvolutions": [
+            { "targetId": "lucemon_satan", "minSteps": 8000, "minWins": 15, "minWinRate": 0.65, "requiresBossId": "boss_machinedramon_piedmon" }
+          ]
+        },
+        {
+          "id": "lucemon_satan",
+          "name": "Lucemon Satan Mode",
+          "stage": "ULTIMATE",
+          "attribute": "VIRUS",
+          "hp": 430,
+          "atk": 140,
+          "spd": 115,
+          "nextEvolutions": []
+        }
+      ]
+    },
+    {
+      "lineId": "line_yukimibotamon",
+      "name": "Yukimibotamon Line (Dark & Light)",
+      "starterId": "yukimibotamon",
+      "stages": [
+        {
+          "id": "yukimibotamon",
+          "name": "Yukimibotamon",
+          "stage": "BABY_1",
+          "attribute": "NONE",
+          "hp": 42,
+          "atk": 13,
+          "spd": 13,
+          "nextEvolutions": [
+            { "targetId": "nyaromon", "minSteps": 50, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "nyaromon",
+          "name": "Nyaromon",
+          "stage": "BABY_2",
+          "attribute": "NONE",
+          "hp": 68,
+          "atk": 19,
+          "spd": 22,
+          "nextEvolutions": [
+            { "targetId": "salamon", "minSteps": 300, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "salamon",
+          "name": "Plotmon / Salamon",
+          "stage": "CHILD",
+          "attribute": "VACCINE",
+          "hp": 115,
+          "atk": 30,
+          "spd": 34,
+          "nextEvolutions": [
+            { "targetId": "blacktailmon", "minSteps": 1500, "minWins": 4, "minWinRate": 0.55, "requiresBossId": null },
+            { "targetId": "tailmon", "minSteps": 1500, "minWins": 3, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "blacktailmon",
+          "name": "BlackTailmon",
+          "stage": "ADULT",
+          "attribute": "VIRUS",
+          "hp": 175,
+          "atk": 56,
+          "spd": 54,
+          "nextEvolutions": [
+            { "targetId": "ladydevimon", "minSteps": 4000, "minWins": 8, "minWinRate": 0.5, "requiresBossId": "boss_etemon" }
+          ]
+        },
+        {
+          "id": "ladydevimon",
+          "name": "LadyDevimon",
+          "stage": "PERFECT",
+          "attribute": "VIRUS",
+          "hp": 275,
+          "atk": 88,
+          "spd": 82,
+          "nextEvolutions": [
+            { "targetId": "lilithmon", "minSteps": 8000, "minWins": 15, "minWinRate": 0.65, "requiresBossId": "boss_machinedramon_piedmon" }
+          ]
+        },
+        {
+          "id": "lilithmon",
+          "name": "Lilithmon",
+          "stage": "ULTIMATE",
+          "attribute": "VIRUS",
+          "hp": 410,
+          "atk": 135,
+          "spd": 112,
+          "nextEvolutions": []
+        },
+        {
+          "id": "tailmon",
+          "name": "Tailmon",
+          "stage": "ADULT",
+          "attribute": "VACCINE",
+          "hp": 180,
+          "atk": 52,
+          "spd": 58,
+          "nextEvolutions": [
+            { "targetId": "angewoman", "minSteps": 4000, "minWins": 8, "minWinRate": 0.5, "requiresBossId": "boss_etemon" }
+          ]
+        },
+        {
+          "id": "angewoman",
+          "name": "Angewomon",
+          "stage": "PERFECT",
+          "attribute": "VACCINE",
+          "hp": 285,
+          "atk": 84,
+          "spd": 88,
+          "nextEvolutions": [
+            { "targetId": "ophanimon", "minSteps": 8000, "minWins": 15, "minWinRate": 0.65, "requiresBossId": "boss_machinedramon_piedmon" }
+          ]
+        },
+        {
+          "id": "ophanimon",
+          "name": "Ophanimon",
+          "stage": "ULTIMATE",
+          "attribute": "VACCINE",
+          "hp": 420,
+          "atk": 126,
+          "spd": 114,
+          "nextEvolutions": [
+            { "targetId": "holydramon", "minSteps": 10000, "minWins": 25, "minWinRate": 0.65, "requiresBossId": "boss_apocalymon" }
+          ]
+        },
+        {
+          "id": "holydramon",
+          "name": "Holydramon",
+          "stage": "MEGA_PLUS",
+          "attribute": "DATA",
+          "hp": 470,
+          "atk": 138,
+          "spd": 122,
+          "nextEvolutions": []
+        }
+      ]
+    },
+    {
+      "lineId": "line_poyomon",
+      "name": "Poyomon Line",
+      "starterId": "poyomon",
+      "stages": [
+        {
+          "id": "poyomon",
+          "name": "Poyomon",
+          "stage": "BABY_1",
+          "attribute": "NONE",
+          "hp": 42,
+          "atk": 11,
+          "spd": 14,
+          "nextEvolutions": [
+            { "targetId": "tokomon", "minSteps": 50, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "tokomon",
+          "name": "Tokomon",
+          "stage": "BABY_2",
+          "attribute": "NONE",
+          "hp": 70,
+          "atk": 19,
+          "spd": 20,
+          "nextEvolutions": [
+            { "targetId": "patamon", "minSteps": 300, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "patamon",
+          "name": "Patamon",
+          "stage": "CHILD",
+          "attribute": "DATA",
+          "hp": 118,
+          "atk": 29,
+          "spd": 32,
+          "nextEvolutions": [
+            { "targetId": "angemon", "minSteps": 1500, "minWins": 3, "minWinRate": 0.4, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "angemon",
+          "name": "Angemon",
+          "stage": "ADULT",
+          "attribute": "VACCINE",
+          "hp": 185,
+          "atk": 54,
+          "spd": 50,
+          "nextEvolutions": [
+            { "targetId": "holy_angemon", "minSteps": 4000, "minWins": 8, "minWinRate": 0.5, "requiresBossId": "boss_etemon" }
+          ]
+        },
+        {
+          "id": "holy_angemon",
+          "name": "HolyAngemon",
+          "stage": "PERFECT",
+          "attribute": "VACCINE",
+          "hp": 295,
+          "atk": 86,
+          "spd": 78,
+          "nextEvolutions": [
+            { "targetId": "seraphimon", "minSteps": 8000, "minWins": 15, "minWinRate": 0.65, "requiresBossId": "boss_machinedramon_piedmon" }
+          ]
+        },
+        {
+          "id": "seraphimon",
+          "name": "Seraphimon",
+          "stage": "ULTIMATE",
+          "attribute": "VACCINE",
+          "hp": 435,
+          "atk": 130,
+          "spd": 108,
+          "nextEvolutions": []
+        }
+      ]
+    },
+    {
+      "lineId": "line_relemon",
+      "name": "Relemon Line",
+      "starterId": "relemon",
+      "stages": [
+        {
+          "id": "relemon",
+          "name": "Relemon",
+          "stage": "BABY_1",
+          "attribute": "NONE",
+          "hp": 40,
+          "atk": 13,
+          "spd": 15,
+          "nextEvolutions": [
+            { "targetId": "viximon", "minSteps": 50, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "viximon",
+          "name": "Viximon",
+          "stage": "BABY_2",
+          "attribute": "NONE",
+          "hp": 66,
+          "atk": 20,
+          "spd": 22,
+          "nextEvolutions": [
+            { "targetId": "renamon", "minSteps": 300, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "renamon",
+          "name": "Renamon",
+          "stage": "CHILD",
+          "attribute": "DATA",
+          "hp": 112,
+          "atk": 33,
+          "spd": 36,
+          "nextEvolutions": [
+            { "targetId": "kyubimon", "minSteps": 1500, "minWins": 3, "minWinRate": 0.4, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "kyubimon",
+          "name": "Kyubimon",
+          "stage": "ADULT",
+          "attribute": "DATA",
+          "hp": 178,
+          "atk": 55,
+          "spd": 57,
+          "nextEvolutions": [
+            { "targetId": "taomon", "minSteps": 4000, "minWins": 8, "minWinRate": 0.5, "requiresBossId": "boss_etemon" }
+          ]
+        },
+        {
+          "id": "taomon",
+          "name": "Taomon",
+          "stage": "PERFECT",
+          "attribute": "DATA",
+          "hp": 280,
+          "atk": 87,
+          "spd": 86,
+          "nextEvolutions": [
+            { "targetId": "sakuyamon", "minSteps": 8000, "minWins": 15, "minWinRate": 0.65, "requiresBossId": "boss_machinedramon_piedmon" }
+          ]
+        },
+        {
+          "id": "sakuyamon",
+          "name": "Sakuyamon",
+          "stage": "ULTIMATE",
+          "attribute": "DATA",
+          "hp": 415,
+          "atk": 128,
+          "spd": 118,
+          "nextEvolutions": [
+            { "targetId": "sakuyamon_x", "minSteps": 10000, "minWins": 25, "minWinRate": 0.65, "requiresBossId": "boss_apocalymon" }
+          ]
+        },
+        {
+          "id": "sakuyamon_x",
+          "name": "Sakuyamon X-Antibody",
+          "stage": "MEGA_PLUS",
+          "attribute": "DATA",
+          "hp": 465,
+          "atk": 142,
+          "spd": 128,
+          "nextEvolutions": []
+        }
+      ]
+    },
+    {
+      "lineId": "line_keemon",
+      "name": "Keemon Line",
+      "starterId": "keemon",
+      "stages": [
+        {
+          "id": "keemon",
+          "name": "Keemon",
+          "stage": "BABY_1",
+          "attribute": "NONE",
+          "hp": 41,
+          "atk": 14,
+          "spd": 14,
+          "nextEvolutions": [
+            { "targetId": "yaamon", "minSteps": 50, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "yaamon",
+          "name": "Yaamon",
+          "stage": "BABY_2",
+          "attribute": "NONE",
+          "hp": 67,
+          "atk": 21,
+          "spd": 21,
+          "nextEvolutions": [
+            { "targetId": "impmon", "minSteps": 300, "minWins": 0, "minWinRate": 0.0, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "impmon",
+          "name": "Impmon",
+          "stage": "CHILD",
+          "attribute": "VIRUS",
+          "hp": 114,
+          "atk": 35,
+          "spd": 35,
+          "nextEvolutions": [
+            { "targetId": "baalmon", "minSteps": 1500, "minWins": 3, "minWinRate": 0.4, "requiresBossId": null }
+          ]
+        },
+        {
+          "id": "baalmon",
+          "name": "Baalmon",
+          "stage": "ADULT",
+          "attribute": "VIRUS",
+          "hp": 182,
+          "atk": 59,
+          "spd": 52,
+          "nextEvolutions": [
+            { "targetId": "beelzemon", "minSteps": 4000, "minWins": 8, "minWinRate": 0.5, "requiresBossId": "boss_etemon" }
+          ]
+        },
+        {
+          "id": "beelzemon",
+          "name": "Beelzemon",
+          "stage": "PERFECT",
+          "attribute": "VIRUS",
+          "hp": 290,
+          "atk": 94,
+          "spd": 84,
+          "nextEvolutions": [
+            { "targetId": "beelzemon_blast", "minSteps": 8000, "minWins": 15, "minWinRate": 0.65, "requiresBossId": "boss_machinedramon_piedmon" }
+          ]
+        },
+        {
+          "id": "beelzemon_blast",
+          "name": "Beelzemon Blast Mode",
+          "stage": "ULTIMATE",
+          "attribute": "VIRUS",
+          "hp": 430,
+          "atk": 138,
+          "spd": 116,
+          "nextEvolutions": [
+            { "targetId": "beelzemon_alt", "minSteps": 10000, "minWins": 25, "minWinRate": 0.65, "requiresBossId": "boss_apocalymon" }
+          ]
+        },
+        {
+          "id": "beelzemon_alt",
+          "name": "Beelzemon Alternative Mode",
+          "stage": "MEGA_PLUS",
+          "attribute": "VIRUS",
+          "hp": 475,
+          "atk": 146,
+          "spd": 124,
+          "nextEvolutions": []
+        }
+      ]
+    }
+  ]
+}
